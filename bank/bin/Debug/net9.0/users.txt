@@ -1,0 +1,2 @@
+1;Olek;Wasowicz;1;880
+2;w;w;2;20

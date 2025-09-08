@@ -1,0 +1,14 @@
+/Users/olek/Desktop/szkola/rpi/bank/bank/bin/Debug/net9.0/bank
+/Users/olek/Desktop/szkola/rpi/bank/bank/bin/Debug/net9.0/bank.deps.json
+/Users/olek/Desktop/szkola/rpi/bank/bank/bin/Debug/net9.0/bank.runtimeconfig.json
+/Users/olek/Desktop/szkola/rpi/bank/bank/bin/Debug/net9.0/bank.dll
+/Users/olek/Desktop/szkola/rpi/bank/bank/bin/Debug/net9.0/bank.pdb
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.AssemblyInfoInputs.cache
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.AssemblyInfo.cs
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.csproj.CoreCompileInputs.cache
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.dll
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/refint/bank.dll
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.pdb
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/bank.genruntimeconfig.cache
+/Users/olek/Desktop/szkola/rpi/bank/bank/obj/Debug/net9.0/ref/bank.dll
